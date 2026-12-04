@@ -1,0 +1,28 @@
+{
+  "country": "France",
+  "parliament": {
+    "name": "Assemblée nationale",
+    "totalSeats": 577,
+    "lastElectionDate": "2024-07-07"
+  },
+  "source": {
+    "name": "Assemblée nationale (groupes parlementaires, composition actuelle)",
+    "url": "https://www.robert-schuman.eu/fr/nos-dossiers-pedagogiques/france",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "Rassemblement National", "abbreviation": "RN", "seats": 121, "color": "#0B4EA2", "position": "rechts" },
+    { "name": "Ensemble pour la République", "abbreviation": "EPR", "seats": 90, "color": "#FFCC00", "position": "midden" },
+    { "name": "La France Insoumise", "abbreviation": "LFI", "seats": 70, "color": "#CC2443", "position": "links" },
+    { "name": "Socialistes et apparentés", "abbreviation": "PS", "seats": 68, "color": "#F26D7D", "position": "links" },
+    { "name": "Droite Républicaine", "abbreviation": "DR", "seats": 47, "color": "#0066CC", "position": "rechts" },
+    { "name": "Écologiste et Social", "abbreviation": "EcoS", "seats": 38, "color": "#1FB24A", "position": "links" },
+    { "name": "Les Démocrates (MoDem)", "abbreviation": "MoDem", "seats": 37, "color": "#FF8200", "position": "midden" },
+    { "name": "Horizons & Indépendants", "abbreviation": "HOR", "seats": 35, "color": "#00A3A1", "position": "midden" },
+    { "name": "Libertés, Indépendants, Outre-mer et Territoires", "abbreviation": "LIOT", "seats": 23, "color": "#8E44AD", "position": "midden" },
+    { "name": "Gauche Démocrate et Républicaine", "abbreviation": "GDR", "seats": 17, "color": "#8B0000", "position": "links" },
+    { "name": "Union des Droites pour la République", "abbreviation": "UDR", "seats": 17, "color": "#4A69BD", "position": "rechts" },
+    { "name": "Non-inscrits", "abbreviation": "NI", "seats": 11, "color": "#AAAAAA", "position": "midden" },
+    { "name": "Sièges vacants", "abbreviation": "Vacant", "seats": 3, "color": "#DDDDDD", "position": "midden" }
+  ]
+}

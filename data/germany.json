@@ -1,0 +1,22 @@
+{
+  "country": "Germany",
+  "parliament": {
+    "name": "Bundestag",
+    "totalSeats": 630,
+    "lastElectionDate": "2025-02-23"
+  },
+  "source": {
+    "name": "Bundeswahlleiterin",
+    "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99.html",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "CDU", "abbreviation": "CDU", "seats": 164, "color": "#000000", "position": "midden" },
+    { "name": "Alternative für Deutschland", "abbreviation": "AfD", "seats": 152, "color": "#0489DB", "position": "rechts" },
+    { "name": "SPD", "abbreviation": "SPD", "seats": 120, "color": "#E3000F", "position": "links" },
+    { "name": "Bündnis 90/Die Grünen", "abbreviation": "Grüne", "seats": 85, "color": "#64A12D", "position": "links" },
+    { "name": "Die Linke", "abbreviation": "Linke", "seats": 64, "color": "#BE3075", "position": "links" },
+    { "name": "CSU", "abbreviation": "CSU", "seats": 44, "color": "#008AC5", "position": "midden" },
+    { "name": "Südschleswigscher Wählerverband", "abbreviation": "SSW", "seats": 1, "color": "#003C8F", "position": "links" }
+  ]
+}

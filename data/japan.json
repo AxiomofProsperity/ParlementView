@@ -1,0 +1,26 @@
+{
+  "country": "Japan",
+  "parliament": {
+    "name": "House of Representatives (Shugiin)",
+    "totalSeats": 465,
+    "lastElectionDate": "2024-10-27"
+  },
+  "source": {
+    "name": "Wikipedia — Results of the 2024 Japanese general election",
+    "url": "https://en.wikipedia.org/wiki/Results_of_the_2024_Japanese_general_election",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "Liberal Democratic Party", "abbreviation": "LDP", "seats": 191, "color": "#C8102E", "position": "rechts" },
+    { "name": "Constitutional Democratic Party", "abbreviation": "CDP", "seats": 148, "color": "#0057A6", "position": "links" },
+    { "name": "Ishin (Japan Innovation Party)", "abbreviation": "Ishin", "seats": 38, "color": "#00A651", "position": "rechts" },
+    { "name": "Democratic Party for the People", "abbreviation": "DPP", "seats": 28, "color": "#F39800", "position": "midden" },
+    { "name": "Komeito", "abbreviation": "Komeito", "seats": 24, "color": "#F291C1", "position": "midden" },
+    { "name": "Reiwa Shinsengumi", "abbreviation": "Reiwa", "seats": 9, "color": "#C9005F", "position": "links" },
+    { "name": "Japanese Communist Party", "abbreviation": "JCP", "seats": 8, "color": "#DA251C", "position": "links" },
+    { "name": "Sanseitō", "abbreviation": "Sanseitō", "seats": 3, "color": "#7B1E3A", "position": "rechts" },
+    { "name": "Conservative Party of Japan", "abbreviation": "CPJ", "seats": 3, "color": "#1A3C6E", "position": "rechts" },
+    { "name": "Social Democratic Party", "abbreviation": "SDP", "seats": 1, "color": "#8B0000", "position": "links" },
+    { "name": "Independents", "abbreviation": "Ind", "seats": 12, "color": "#999999", "position": "midden" }
+  ]
+}

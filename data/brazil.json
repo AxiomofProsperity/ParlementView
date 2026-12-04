@@ -1,0 +1,30 @@
+{
+  "country": "Brazil",
+  "parliament": {
+    "name": "Câmara dos Deputados",
+    "totalSeats": 513,
+    "lastElectionDate": "2022-10-02"
+  },
+  "source": {
+    "name": "CNN Brasil (composição atual das bancadas)",
+    "url": "https://www.cnnbrasil.com.br/eleicoes/bancada-partidos-camara/",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "Partido Liberal", "abbreviation": "PL", "seats": 121, "color": "#003C78", "position": "rechts" },
+    { "name": "PT-PCdoB-PV", "abbreviation": "PT", "seats": 88, "color": "#C8102E", "position": "links" },
+    { "name": "União-PP", "abbreviation": "União", "seats": 87, "color": "#0F6E84", "position": "rechts" },
+    { "name": "Partido Social Democrático", "abbreviation": "PSD", "seats": 43, "color": "#F58220", "position": "midden" },
+    { "name": "Republicanos", "abbreviation": "Rep", "seats": 41, "color": "#2E7D32", "position": "rechts" },
+    { "name": "Movimento Democrático Brasileiro", "abbreviation": "MDB", "seats": 36, "color": "#D4AF37", "position": "midden" },
+    { "name": "Podemos", "abbreviation": "Podemos", "seats": 27, "color": "#29B6F6", "position": "midden" },
+    { "name": "Partido Socialista Brasileiro", "abbreviation": "PSB", "seats": 15, "color": "#E91E63", "position": "links" },
+    { "name": "PSOL-Rede", "abbreviation": "PSOL", "seats": 15, "color": "#9C27B0", "position": "links" },
+    { "name": "PSDB-Cidadania", "abbreviation": "PSDB", "seats": 11, "color": "#42A5F5", "position": "midden" },
+    { "name": "Novo", "abbreviation": "Novo", "seats": 10, "color": "#FF6F00", "position": "rechts" },
+    { "name": "PRD-Solidariedade", "abbreviation": "PRD", "seats": 7, "color": "#FBC02D", "position": "midden" },
+    { "name": "PDT", "abbreviation": "PDT", "seats": 6, "color": "#EF5350", "position": "links" },
+    { "name": "Avante", "abbreviation": "Avante", "seats": 5, "color": "#66BB6A", "position": "midden" },
+    { "name": "Missão", "abbreviation": "Missão", "seats": 1, "color": "#7E57C2", "position": "midden" }
+  ]
+}

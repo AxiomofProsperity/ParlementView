@@ -1,0 +1,18 @@
+{
+  "country": "United States",
+  "parliament": {
+    "name": "House of Representatives",
+    "totalSeats": 435,
+    "lastElectionDate": "2024-11-05"
+  },
+  "source": {
+    "name": "Congress.gov (119th Congress)",
+    "url": "https://www.congress.gov/crs-product/R48535",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "Republican Party", "abbreviation": "R", "seats": 219, "color": "#E9141D", "position": "rechts" },
+    { "name": "Democratic Party", "abbreviation": "D", "seats": 215, "color": "#0015BC", "position": "links" },
+    { "name": "Independent", "abbreviation": "Ind", "seats": 1, "color": "#808080", "position": "midden" }
+  ]
+}

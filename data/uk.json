@@ -1,0 +1,30 @@
+{
+  "country": "United Kingdom",
+  "parliament": {
+    "name": "House of Commons",
+    "totalSeats": 650,
+    "lastElectionDate": "2024-07-04"
+  },
+  "source": {
+    "name": "UK Parliament / House of Commons Library",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10009/",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "Labour", "abbreviation": "Lab", "seats": 411, "color": "#E4003B", "position": "links" },
+    { "name": "Conservative", "abbreviation": "Con", "seats": 121, "color": "#0087DC", "position": "rechts" },
+    { "name": "Liberal Democrats", "abbreviation": "LD", "seats": 72, "color": "#FAA61A", "position": "midden" },
+    { "name": "Scottish National Party", "abbreviation": "SNP", "seats": 9, "color": "#FFF200", "position": "links" },
+    { "name": "Sinn Féin", "abbreviation": "SF", "seats": 7, "color": "#326760", "position": "links" },
+    { "name": "Independent", "abbreviation": "Ind", "seats": 6, "color": "#9E9E9E", "position": "midden" },
+    { "name": "Reform UK", "abbreviation": "RefUK", "seats": 5, "color": "#12B6CF", "position": "rechts" },
+    { "name": "Democratic Unionist Party", "abbreviation": "DUP", "seats": 5, "color": "#9B1C2E", "position": "rechts" },
+    { "name": "Green Party of England and Wales", "abbreviation": "Green", "seats": 4, "color": "#6AB023", "position": "links" },
+    { "name": "Plaid Cymru", "abbreviation": "PC", "seats": 4, "color": "#008142", "position": "links" },
+    { "name": "Social Democratic and Labour Party", "abbreviation": "SDLP", "seats": 2, "color": "#4D9078", "position": "links" },
+    { "name": "Alliance Party of Northern Ireland", "abbreviation": "APNI", "seats": 1, "color": "#F6CB2F", "position": "midden" },
+    { "name": "Ulster Unionist Party", "abbreviation": "UUP", "seats": 1, "color": "#48A5DA", "position": "rechts" },
+    { "name": "Traditional Unionist Voice", "abbreviation": "TUV", "seats": 1, "color": "#13284B", "position": "rechts" },
+    { "name": "Speaker (Lindsay Hoyle)", "abbreviation": "Speaker", "seats": 1, "color": "#4A4A4A", "position": "midden" }
+  ]
+}

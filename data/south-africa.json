@@ -1,0 +1,33 @@
+{
+  "country": "South Africa",
+  "parliament": {
+    "name": "National Assembly",
+    "totalSeats": 400,
+    "lastElectionDate": "2024-05-29"
+  },
+  "source": {
+    "name": "Wikipedia — 2024 South African general election",
+    "url": "https://en.wikipedia.org/wiki/2024_South_African_general_election",
+    "lastUpdated": "2026-12-03"
+  },
+  "parties": [
+    { "name": "African National Congress", "abbreviation": "ANC", "seats": 159, "color": "#007A4D", "position": "links" },
+    { "name": "Democratic Alliance", "abbreviation": "DA", "seats": 87, "color": "#0F4C9B", "position": "rechts" },
+    { "name": "uMkhonto weSizwe", "abbreviation": "MK", "seats": 58, "color": "#B8860B", "position": "links" },
+    { "name": "Economic Freedom Fighters", "abbreviation": "EFF", "seats": 39, "color": "#E4032E", "position": "links" },
+    { "name": "Inkatha Freedom Party", "abbreviation": "IFP", "seats": 17, "color": "#8B0000", "position": "rechts" },
+    { "name": "Patriotic Alliance", "abbreviation": "PA", "seats": 9, "color": "#1B1B3A", "position": "rechts" },
+    { "name": "Freedom Front Plus", "abbreviation": "FF+", "seats": 6, "color": "#FF8200", "position": "rechts" },
+    { "name": "ActionSA", "abbreviation": "ActionSA", "seats": 6, "color": "#5B2C6F", "position": "rechts" },
+    { "name": "African Christian Democratic Party", "abbreviation": "ACDP", "seats": 3, "color": "#00695C", "position": "rechts" },
+    { "name": "United Democratic Movement", "abbreviation": "UDM", "seats": 3, "color": "#1565C0", "position": "midden" },
+    { "name": "Rise Mzansi", "abbreviation": "RISE", "seats": 2, "color": "#EC407A", "position": "midden" },
+    { "name": "Build One South Africa", "abbreviation": "BOSA", "seats": 2, "color": "#26A69A", "position": "midden" },
+    { "name": "African Transformation Movement", "abbreviation": "ATM", "seats": 2, "color": "#6D4C41", "position": "midden" },
+    { "name": "Al Jama-ah", "abbreviation": "Al Jama-ah", "seats": 2, "color": "#827717", "position": "midden" },
+    { "name": "National Coloured Congress", "abbreviation": "NCC", "seats": 2, "color": "#7B1FA2", "position": "midden" },
+    { "name": "Pan Africanist Congress of Azania", "abbreviation": "PAC", "seats": 1, "color": "#4E342E", "position": "links" },
+    { "name": "United Africans Transformation", "abbreviation": "UAT", "seats": 1, "color": "#283593", "position": "midden" },
+    { "name": "Good", "abbreviation": "Good", "seats": 1, "color": "#FBC02D", "position": "midden" }
+  ]
+}
