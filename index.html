@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ParliamentView</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="logo">
+        <svg viewBox="0 0 28 16" aria-hidden="true">
+          <path d="M2 15a12 12 0 0 1 24 0" fill="none" stroke="#1f2430" stroke-width="3" />
+          <path d="M8 15a6 6 0 0 1 12 0" fill="none" stroke="#f28c1b" stroke-width="3" />
+        </svg>
+        ParliamentView
+      </h1>
+    </header>
+
+    <div class="layout">
+      <aside id="country-list">
+        <h2>Countries</h2>
+        <ul>
+          <li>
+            <button class="country-button" data-country="netherlands">
+              Netherlands
+            </button>
+          </li>
+          <li>
+            <button class="country-button" data-country="germany">
+              Germany
+            </button>
+          </li>
+          <li>
+            <button class="country-button" data-country="uk">
+              United Kingdom
+            </button>
+          </li>
+          <li>
+            <button class="country-button" data-country="france">France</button>
+          </li>
+          <li>
+            <button class="country-button" data-country="usa">
+              United States
+            </button>
+          </li>
+          <li>
+            <button class="country-button" data-country="japan">Japan</button>
+          </li>
+          <li>
+            <button class="country-button" data-country="brazil">Brazil</button>
+          </li>
+          <li>
+            <button class="country-button" data-country="south-africa">
+              South Africa
+            </button>
+          </li>
+        </ul>
+      </aside>
+
+      <main id="parliament-view">
+        <p class="placeholder">Select a country to see its parliament.</p>
+      </main>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

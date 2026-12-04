@@ -1,0 +1,352 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --text: #1f2430;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --surface: #ffffff;
+  --subtle: #f3f4f6;
+  --accent: #f28c1b;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--surface);
+}
+
+.site-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.logo svg {
+  width: 28px;
+  height: 16px;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+#country-list {
+  flex: 0 0 220px;
+  padding: 1.5rem 1rem;
+  border-right: 1px solid var(--border);
+}
+
+#country-list h2 {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+#country-list ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.country-button {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.country-button:hover {
+  background: var(--subtle);
+}
+
+.country-button[aria-current="true"] {
+  background: var(--text);
+  color: white;
+}
+
+.country-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#parliament-view {
+  flex: 1;
+  min-width: 0;
+  padding: 1.5rem 2rem;
+}
+
+.placeholder {
+  color: var(--muted);
+  text-align: center;
+}
+
+.country-header {
+  text-align: center;
+}
+
+.country-title {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.country-subtitle {
+  margin: 0.35rem 0 0;
+}
+
+.country-meta {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.country-body {
+  display: grid;
+  grid-template-columns: minmax(0, 600px);
+  grid-template-areas:
+    "arc"
+    "hint"
+    "card"
+    "legend"
+    "source";
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.semicircle {
+  grid-area: arc;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 600 / 320;
+}
+
+.seat {
+  position: absolute;
+  width: var(--seat-size, 2%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.15s;
+}
+
+.seat.dimmed {
+  opacity: 0.2;
+}
+
+.seat-total {
+  position: absolute;
+  left: 50%;
+  bottom: 3%;
+  transform: translateX(-50%);
+  text-align: center;
+  line-height: 1.1;
+}
+
+.seat-total strong {
+  display: block;
+  font-size: clamp(1.5rem, 6vw, 2.4rem);
+}
+
+.seat-total span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.seat-hint {
+  grid-area: hint;
+  margin: 0.5rem 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.party-list {
+  grid-area: legend;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.4rem 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.party-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.party-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.party-name {
+  flex: 1;
+}
+
+.party-seats {
+  font-variant-numeric: tabular-nums;
+}
+
+.source {
+  grid-area: source;
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.source a {
+  color: inherit;
+}
+
+.party-card {
+  grid-area: card;
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.06);
+}
+
+.party-card[hidden] {
+  display: none;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.card-header .party-color {
+  width: 16px;
+  height: 16px;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.card-fullname {
+  margin: 0.5rem 0 0;
+}
+
+.card-seats {
+  margin: 1.25rem 0 0.5rem;
+  color: var(--muted);
+}
+
+.card-seats strong {
+  margin-right: 0.25rem;
+  font-size: 2rem;
+  color: var(--text);
+}
+
+.seat-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--subtle);
+  overflow: hidden;
+}
+
+.seat-bar span {
+  display: block;
+  height: 100%;
+}
+
+.card-facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 1.25rem;
+  margin: 1.25rem 0 0;
+  font-size: 0.9rem;
+}
+
+.card-facts dt {
+  color: var(--muted);
+}
+
+.card-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+@media (min-width: 1440px) {
+  .country-body {
+    grid-template-columns: minmax(0, 1fr) 600px minmax(0, 1fr);
+    grid-template-areas:
+      ". arc    card"
+      ". hint   card"
+      ". legend card"
+      ". source card";
+    column-gap: 2rem;
+  }
+
+  .party-card {
+    position: sticky;
+    top: 1.5rem;
+    align-self: start;
+    max-width: 300px;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 960px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  #country-list {
+    flex: none;
+    padding: 1rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  #parliament-view {
+    padding: 1.5rem 1rem;
+  }
+
+  #country-list ul {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+  }
+
+  .country-button {
+    border: 1px solid var(--border);
+    white-space: nowrap;
+  }
+
+}
